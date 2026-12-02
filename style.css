@@ -1,0 +1,39 @@
+:root{
+  --bg:#ece7da; --panel:#fbf9f3; --ink:#1b1a17; --line:#cfc8b6; --accent:#2f4bd8;
+  --font:"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.45}
+.top{padding:28px 32px 8px}
+.top h1{margin:0 0 4px;font-size:1.9rem;letter-spacing:-.02em}
+.top p{margin:0;max-width:60ch;color:#58544a}
+.layout{display:grid;grid-template-columns:320px 1fr;gap:24px;padding:24px 32px 40px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px;align-self:start;position:sticky;top:16px}
+.drop{display:grid;place-items:center;text-align:center;min-height:110px;border:2px dashed var(--line);border-radius:6px;cursor:pointer;margin-bottom:16px;transition:border-color .15s,background .15s}
+.drop:hover,.drop:focus-visible,.drop.over{border-color:var(--accent);background:#eef0fc;outline:none}
+.drop small{color:#7a7566}
+fieldset{border:1px solid var(--line);border-radius:6px;margin:0 0 14px;padding:10px 12px 12px}
+legend{padding:0 6px;font-weight:600}
+fieldset label{display:block;margin-top:10px;font-size:.92rem}
+fieldset input[type=range],fieldset select{width:100%;margin-top:4px}
+fieldset select{padding:6px;border:1px solid var(--line);border-radius:4px;background:#fff}
+fieldset input[type=color]{margin-left:8px;vertical-align:middle;border:1px solid var(--line);background:none;height:28px;width:44px;padding:0}
+.check{display:flex!important;gap:8px;align-items:center}
+output{font-variant-numeric:tabular-nums;font-weight:600}
+.actions{display:flex;gap:8px}
+button{flex:1;padding:10px 12px;border:0;border-radius:4px;background:var(--ink);color:#fff;font:inherit;cursor:pointer}
+button:hover{background:#000}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:10px}
+figcaption{font-size:.85rem;color:#6b6759;margin-bottom:8px}
+canvas{width:100%;height:auto;display:block;background:
+  conic-gradient(#ddd 25%,#fff 0 50%,#ddd 0 75%,#fff 0) 0 0/16px 16px}
+.hint{color:#6b6759;margin-top:12px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr;padding:16px}
+  .panel{position:static}
+  .pair{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
