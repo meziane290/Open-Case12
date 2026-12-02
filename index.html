@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10110f">
+  <title>OPEN CASE — Detective Bureau</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Open Case home"><span class="brand-mark">◈</span> OPEN CASE</a>
+    <nav class="desktop-nav">
+      <a href="#library">Case library</a><a href="#procedure">How to play</a><a href="#leaderboard">Leaderboard</a>
+    </nav>
+    <button class="button button-outline sign-in">Sign in</button>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-image" role="img" aria-label="Detective desk at night"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="live-dot"></span> THE BUREAU IS OPEN <span class="eyebrow-line"></span> 4 OPEN FILES ON THE DESK</div>
+        <h1>Every case<br>is still <em>open</em><br>until you close it.</h1>
+        <p class="hero-copy">Inspect crime scenes, collect evidence, break alibis in interrogation and name the culprit. Then write a mystery of your own.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#library">Open the case library <span>↗</span></a>
+          <a class="button button-ghost" href="#create">Create a mystery <span>＋</span></a>
+        </div>
+        <p class="demo-note">New here? <button class="text-button sign-in">Sign in as a demo detective</button> in one click.</p>
+      </div>
+      <div class="hero-stamp">BUREAU<br>ARCHIVES <b>NO. 004</b></div>
+    </section>
+
+    <section class="section caseload" id="library">
+      <div class="section-heading">
+        <div><div class="eyebrow">OFFICIAL FILES</div><h2>Tonight's <em>caseload</em></h2></div>
+        <a class="underlink" href="#all-cases">Full library <span>→</span></a>
+      </div>
+      <div class="case-grid" id="featured-cases"></div>
+    </section>
+
+    <section class="procedure section" id="procedure">
+      <div class="section-heading"><div><div class="eyebrow">PROCEDURE</div><h2>Four steps to a <em>confession</em></h2></div></div>
+      <div class="steps">
+        <article class="step"><span class="step-no">01</span><div class="step-icon">⌕</div><h3>Inspect the scene</h3><p>Sweep every location. Hotspots hide physical, digital and forensic evidence.</p></article>
+        <article class="step"><span class="step-no">02</span><div class="step-icon">☷</div><h3>Interrogate</h3><p>Each clue you find unlocks sharper questions. Catch the lies.</p></article>
+        <article class="step"><span class="step-no">03</span><div class="step-icon">⌘</div><h3>Build the board</h3><p>Pin evidence to suspects, read the timeline, keep notes.</p></article>
+        <article class="step"><span class="step-no">04</span><div class="step-icon">⚑</div><h3>Make the accusation</h3><p>Culprit, method, motive, proof. Score high, climb the ranks.</p></article>
+      </div>
+    </section>
+
+    <section class="section community">
+      <div class="section-heading"><div><div class="eyebrow">COMMUNITY DESK</div><h2>Written by <em>detectives</em></h2></div><a class="underlink" href="#create">Write your own <span>→</span></a></div>
+      <div class="community-card">
+        <div class="community-art">⚓</div>
+        <div class="community-info"><div class="tags"><span>COMMUNITY</span><span>MARITIME SABOTAGE</span><span class="status">UNSOLVED</span></div><h3>The Night Gull Rock Went Dark</h3><p>For forty minutes the Gull Rock light went out, and a cargo ship ran aground. The keeper swears she never left the lamp.</p><small>BY AGENT STERLING</small></div>
+        <div class="community-rating"><strong>03</strong><span>CLUES</span><strong>03</strong><span>SUSPECTS</span></div>
+      </div>
+      <a class="create-strip" href="#create"><span class="create-plus">＋</span><span><b>Build your own case</b><small>Build locations, clues and suspects — no code needed.</small></span><span class="strip-arrow">↗</span></a>
+    </section>
+
+    <section class="section leaderboard" id="leaderboard">
+      <div class="section-heading"><div><div class="eyebrow">BUREAU RANKINGS</div><h2>Top <em>detectives</em></h2></div><a class="underlink" href="#leaderboard">See the full leaderboard <span>→</span></a></div>
+      <div class="rank-list">
+        <div class="rank-row"><span class="rank">01</span><span class="avatar">V</span><span class="rank-name"><b>Detective Vance</b><small>INVESTIGATOR</small></span><strong>238 <small>PTS</small></strong></div>
+        <div class="rank-row"><span class="rank">02</span><span class="avatar avatar-two">S</span><span class="rank-name"><b>Agent Sterling</b><small>INVESTIGATOR</small></span><strong>170 <small>PTS</small></strong></div>
+        <div class="rank-row"><span class="rank">03</span><span class="avatar avatar-three">M</span><span class="rank-name"><b>Inspector Morgan</b><small>ROOKIE</small></span><strong>145 <small>PTS</small></strong></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top"><a class="brand" href="#home"><span class="brand-mark">◈</span> OPEN CASE</a><p>A detective desk for people who read the last page last.<br>Solve official cases, write your own, and climb the bureau's rankings.</p></div>
+    <div class="footer-bottom"><span>OPEN CASE · CASE FILES ARE FICTION · EVERYTHING IS SAVED IN YOUR BROWSER</span><div><a href="#library">Case Library</a><a href="#leaderboard">Leaderboard</a><a href="#procedure">How to Play</a><a href="#create">Create Mystery</a></div></div>
+  </footer>
+
+  <div class="modal-backdrop" id="modal">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" aria-label="Close">×</button>
+      <div class="eyebrow">BUREAU RECORDS</div><h2 id="modal-title">Case file</h2><div id="modal-body"></div>
+    </section>
+  </div>
+</body>
+</html>
